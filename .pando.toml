@@ -1,0 +1,225 @@
+WorkingDir = ''
+Debug = false
+LogFile = ''
+DebugLSP = false
+ContextPaths = []
+AutoCompact = true
+
+[Data]
+Directory = './.pando/data'
+
+[MCPServers]
+
+[Providers]
+[Providers.anthropic]
+APIKey = ''
+BaseURL = ''
+Disabled = false
+UseOAuth = true
+
+[LSP]
+[LSP.gopls]
+Disabled = false
+Command = 'gopls'
+Args = []
+Languages = []
+
+[Agents]
+[Agents.coder]
+Model = ''
+MaxTokens = 32000
+ReasoningEffort = ''
+ThinkingMode = ''
+AutoCompact = false
+AutoCompactThreshold = 0.0
+ContextWindowOverride = 0
+
+[Agents.summarizer]
+Model = ''
+MaxTokens = 90000
+ReasoningEffort = ''
+ThinkingMode = ''
+AutoCompact = false
+AutoCompactThreshold = 0.0
+ContextWindowOverride = 0
+
+[Agents.task]
+Model = ''
+MaxTokens = 16384
+ReasoningEffort = ''
+ThinkingMode = ''
+AutoCompact = false
+AutoCompactThreshold = 0.0
+ContextWindowOverride = 0
+
+[Skills]
+Enabled = true
+Paths = ['./agents/skills']
+
+[SkillsCatalog]
+Enabled = false
+BaseURL = ''
+AutoUpdate = false
+DefaultScope = ''
+
+[TUI]
+Theme = ''
+
+[Permissions]
+AutoApproveTools = false
+
+[Mesnada]
+Enabled = true
+
+[Mesnada.Server]
+Host = '127.0.0.1'
+Port = 9767
+
+[Mesnada.Orchestrator]
+StorePath = ''
+LogDir = ''
+MaxParallel = 5
+DefaultEngine = 'copilot'
+DefaultModel = 'gpt-5.4'
+DefaultMCPConfig = ''
+PersonaPath = ''
+
+[Mesnada.ACP]
+Enabled = true
+DefaultAgent = 'copilot'
+AutoPermission = true
+
+[Mesnada.ACP.Server]
+Enabled = false
+Transports = ['http']
+Host = '0.0.0.0'
+Port = 8766
+MaxSessions = 100
+SessionTimeout = '30m'
+RequireAuth = false
+
+[Mesnada.TUI]
+Enabled = true
+WebUI = false
+
+[Shell]
+Path = ''
+Args = []
+
+[Bash]
+BannedCommands = []
+AllowedCommands = []
+
+[Remembrances]
+Enabled = true
+KBPath = ''
+KBWatch = false
+KBAutoImport = false
+AutoIndexSessions = false
+DocumentEmbeddingProvider = 'ollama'
+DocumentEmbeddingModel = 'nomic-embed-text'
+DocumentEmbeddingBaseURL = ''
+DocumentEmbeddingAPIKey = ''
+CodeEmbeddingProvider = 'ollama'
+CodeEmbeddingModel = 'hf.co/limcheekin/CodeRankEmbed-GGUF:Q4_K_M'
+CodeEmbeddingBaseURL = ''
+CodeEmbeddingAPIKey = ''
+UseSameModel = false
+ChunkSize = 800
+ChunkOverlap = 100
+IndexWorkers = 4
+ContextEnrichmentEnabled = false
+ContextEnrichmentKBResults = 0
+ContextEnrichmentCodeResults = 0
+ContextEnrichmentCodeProject = ''
+
+[Server]
+Enabled = true
+Host = 'localhost'
+Port = 9999
+RequireAuth = false
+
+[Lua]
+Enabled = false
+ScriptPath = ''
+Timeout = ''
+StrictMode = false
+HotReload = false
+LogFilteredData = false
+
+[MCPGateway]
+Enabled = true
+FavoriteThreshold = 3
+MaxFavorites = 10
+FavoriteWindowDays = 7
+DecayDays = 30
+
+[InternalTools]
+FetchEnabled = false
+FetchMaxSizeMB = 0
+GoogleSearchEnabled = false
+GoogleAPIKey = ''
+GoogleSearchEngineID = ''
+BraveSearchEnabled = false
+BraveAPIKey = ''
+PerplexitySearchEnabled = false
+PerplexityAPIKey = ''
+ExaSearchEnabled = false
+ExaAPIKey = ''
+Context7Enabled = false
+BrowserEnabled = false
+BrowserHeadless = false
+BrowserTimeout = 0
+BrowserUserDataDir = ''
+BrowserMaxSessions = 0
+
+[Snapshots]
+Enabled = true
+MaxSnapshots = 5
+MaxFileSize = '10MB'
+ExcludePatterns = []
+AutoCleanupDays = 30
+
+[evaluator]
+enabled = false
+model = ''
+provider = ''
+alphaWeight = 0.8
+betaWeight = 0.2
+explorationC = 1.41
+minSessionsForUCB = 5
+correctionsPatterns = []
+maxTokensBaseline = 50
+maxSkills = 100
+judgePromptTemplate = ''
+async = true
+
+[cliAssist]
+Model = ''
+Timeout = 0
+
+[PersonaAutoSelect]
+Enabled = false
+PersonaPath = ''
+
+[acp]
+enabled = false
+max_sessions = 0
+idle_timeout = ''
+log_level = ''
+auto_permission = false
+
+[OpenLit]
+Enabled = false
+Endpoint = ''
+ServiceName = ''
+Insecure = false
+
+[Projects]
+Enabled = true
+AutoRestore = false
+MaxProjects = 20
+
+[CronJobs]
+Enabled = false
+Jobs = []

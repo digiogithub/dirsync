@@ -1,0 +1,112 @@
+{
+  "snapshot": {
+    "id": "3ab43a92-a3a1-436b-9cb2-1d3817183b6f",
+    "session_id": "6e11ba7e-b8d7-48f7-a445-7f32d4b647b1",
+    "type": "start",
+    "description": "Session start: ACP Session",
+    "working_dir": "/www/dirsync",
+    "file_count": 14,
+    "total_size": 67796,
+    "created_at": 1776803833
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "hash": "44c92e3a70ad3307b7056871c2bdb096d8bfa9373f5bf06a79bb6324a20ff2fb",
+      "size": 8,
+      "mod_time": 1776791696,
+      "is_dir": false
+    },
+    {
+      "path": ".pando.toml",
+      "hash": "06161f515092bb82b1963d2a81a3a10348e227f5dcbaa45b06a4d5bf718ef025",
+      "size": 3583,
+      "mod_time": 1776803822,
+      "is_dir": false
+    },
+    {
+      "path": "AGENTS.md",
+      "hash": "f4236cb3b560561fe09d6959e252f1d422d8b4da3e3c23d22068097bd1c4a955",
+      "size": 1784,
+      "mod_time": 1776803721,
+      "is_dir": false
+    },
+    {
+      "path": "Cargo.toml",
+      "hash": "4c8dbd1c5915b9e22ecb77008e50b7cf9a4b8c64267bc2d5ef51c3aeadbff264",
+      "size": 675,
+      "mod_time": 1776792426,
+      "is_dir": false
+    },
+    {
+      "path": "README.md",
+      "hash": "6b41a09c2af4641f5b53ec0498aa7f5cfeeb0f63969d6fe58904be1a8c2da385",
+      "size": 4319,
+      "mod_time": 1776792678,
+      "is_dir": false
+    },
+    {
+      "path": "build.sh",
+      "hash": "0b693b02da34f676b1bde5636671b708e02fad95e703dac010097929f3032a82",
+      "size": 425,
+      "mod_time": 1776792684,
+      "is_dir": false
+    },
+    {
+      "path": "src",
+      "hash": "",
+      "size": 0,
+      "mod_time": 1776792420,
+      "is_dir": true
+    },
+    {
+      "path": "src/cli.rs",
+      "hash": "c15e608b31c085d5e7d122afc21259ac499b30c080db7f301e268ecff7680142",
+      "size": 2088,
+      "mod_time": 1776792450,
+      "is_dir": false
+    },
+    {
+      "path": "src/diff.rs",
+      "hash": "0d6a7fc1bed480aa1359bde2a2ea1a8d2f3ba3de36c14dbd438fea1f9c9f9385",
+      "size": 8829,
+      "mod_time": 1776792520,
+      "is_dir": false
+    },
+    {
+      "path": "src/git_history.rs",
+      "hash": "2786fb108b0e1e000b0ec870a5709c7623830fdce8d9cce7fca8954544faa089",
+      "size": 6402,
+      "mod_time": 1776792488,
+      "is_dir": false
+    },
+    {
+      "path": "src/main.rs",
+      "hash": "a6e07b093103686dd4d3193783011ff076da211beac39ebcba53ae811190aae4",
+      "size": 3138,
+      "mod_time": 1776792440,
+      "is_dir": false
+    },
+    {
+      "path": "src/merge.rs",
+      "hash": "1cfe2ff0ab633b95fbe21d2c40607e26e6e6839538da0d7ae1252eccd7aee7ab",
+      "size": 5575,
+      "mod_time": 1776792542,
+      "is_dir": false
+    },
+    {
+      "path": "src/scanner.rs",
+      "hash": "052bcfb8cd6c7d18b6c31b28304e8629059104f765a97c68bd5182f94b6bad32",
+      "size": 2430,
+      "mod_time": 1776792462,
+      "is_dir": false
+    },
+    {
+      "path": "src/ui.rs",
+      "hash": "9a87a7a48b8bd33a794a8af6208b6c0338f2883f40fe24549db7100e6dd7ec35",
+      "size": 28540,
+      "mod_time": 1776792652,
+      "is_dir": false
+    }
+  ]
+}
